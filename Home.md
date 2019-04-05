@@ -16,7 +16,7 @@ cd wtdbg2 && make
 
 ./wtpoa-cns -i maize_subsample.ctg.lay.gz -fo maize_subsample.ctg.fa
 
-Next we'll look at the contigs, find the biggest one, and cross our fingers that it's the chloroplast...
+Next we'll look at the contigs, find the biggest one, which is probably the chloroplast. Let's blast it to the NCBI database. Can we build a distance-based tree of some of the alignments, and see which maize species and line our mini-maize is most closely related to?
 
 ### How repetitive is the corn genome?
 
