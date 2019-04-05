@@ -14,6 +14,8 @@ cd wtdbg2 && make
 
 ./wtpoa-cns -i maize_4k.ctg.lay.gz -fo maize_4k.ctg.fa
 
+Next we'll look at the contigs, find the biggest one, and cross our fingers that it's the chloroplast...
+
 ### How repetitive is the corn genome?
 
 18 years ago, Blake published this paper (https://genome.cshlp.org/content/11/10/1660.full.pdf+html) that assessed the repetitive content of the corn genome by randomly sequencing small pieces of around 10,000 Bacterial Artificial Clones (BACs). Today we're going to re-do this analysis and see if Blake was right!
