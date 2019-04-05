@@ -12,7 +12,7 @@ git clone https://github.com/ruanjue/wtdbg2
 
 cd wtdbg2 && make
 
-./wtdbg2 -i ../maize_subsample.fq -o maize_4k -p 0 -k 15 -AS 2 -s 0.05 -L 5000
+./wtdbg2 -i ../maize_subsample.fq -o maize_subsample -p 0 -k 15 -AS 2 -s 0.05 -L 5000
 
 ./wtpoa-cns -i maize_subsample.ctg.lay.gz -fo maize_subsample.ctg.fa
 
