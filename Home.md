@@ -9,3 +9,8 @@ We'll start by taking 8,000 random reads, and trying to assemble a chloroplast t
 git clone https://github.com/ruanjue/wtdbg2
 
 cd wtdbg2 && make
+
+
+**How repetitive is the corn genome?**
+
+
