@@ -1,6 +1,6 @@
 Today in class you'll be analyzing some of the Oxford Nanopore data from the mini-maize genome we started sequencing. So far we've generated a little more than 9 gigabases of sequence data from Mini-maize. 
 
-![data](https://imgur.com/ueH7npk)
+![data](https://i.imgur.com/ueH7npk.png)
 
 
 You'll be using public databases and tools to analyze individual reads, and present your findings to the rest of the class. First, break yourselves up into 4 groups. 
