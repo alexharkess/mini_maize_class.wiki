@@ -11,7 +11,7 @@ git clone https://github.com/ruanjue/wtdbg2
 cd wtdbg2 && make
 
 
-**How repetitive is the corn genome?**
+### How repetitive is the corn genome?
 
 18 years ago, Blake published this paper (https://genome.cshlp.org/content/11/10/1660.full.pdf+html) that assessed the repetitive content of the corn genome by randomly sequencing small pieces of around 10,000 Bacterial Artificial Clones (BACs). Today we're going to re-do this analysis and see if Blake was right!
 
