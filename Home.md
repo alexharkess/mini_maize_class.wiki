@@ -15,6 +15,6 @@ cd wtdbg2 && make
 
 18 years ago, Blake published this paper (https://genome.cshlp.org/content/11/10/1660.full.pdf+html) that assessed the repetitive content of the corn genome by randomly sequencing small pieces of around 10,000 Bacterial Artificial Clones (BACs). Today we're going to re-do this analysis and see if Blake was right!
 
-I have uploaded 8,000 random reads to the github link here (https://raw.githubusercontent.com/alexharkess/mini_maize_class/master/fastq_runid_15982e00f65887b19e6f3692f629d6dab2af2e09_0.fastq). Everyone individually grab a random chunk, copy and paste it into the NCBI blastx webserver (https://blast.ncbi.nlm.nih.gov/Blast.cgi?LINK_LOC=blasthome&PAGE_TYPE=BlastSearch&PROGRAM=blastx). What percent of us have a chunk that is part of a repetitive element?
+I have uploaded our 8,000 random reads to the github link here (https://raw.githubusercontent.com/alexharkess/mini_maize_class/master/fastq_runid_15982e00f65887b19e6f3692f629d6dab2af2e09_0.fastq). Everyone individually grab a random chunk, copy and paste it into the NCBI blastx webserver (https://blast.ncbi.nlm.nih.gov/Blast.cgi?LINK_LOC=blasthome&PAGE_TYPE=BlastSearch&PROGRAM=blastx). What percent of us have a chunk that is part of a repetitive element?
 
 
