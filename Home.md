@@ -1,4 +1,4 @@
-Today in class you'll be analyzing some of the Oxford Nanopore data from the mini-maize genome we started sequencing. First, break yourselves up into 4 groups. 
+Today in class you'll be analyzing some of the Oxford Nanopore data from the mini-maize genome we started sequencing. You'll be using public databases and tools to analyze individual reads, and present your findings to the rest of the class. First, break yourselves up into 4 groups. 
 
 Group 1: Team transposon
 
