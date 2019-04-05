@@ -12,9 +12,9 @@ git clone https://github.com/ruanjue/wtdbg2
 
 cd wtdbg2 && make
 
-./wtdbg2 -i ../maize8k.fq -o maize_4k -p 0 -k 15 -AS 2 -s 0.05 -L 5000
+./wtdbg2 -i ../maize_subsample.fq -o maize_4k -p 0 -k 15 -AS 2 -s 0.05 -L 5000
 
-./wtpoa-cns -i maize_4k.ctg.lay.gz -fo maize_4k.ctg.fa
+./wtpoa-cns -i maize_subsample.ctg.lay.gz -fo maize_subsample.ctg.fa
 
 Next we'll look at the contigs, find the biggest one, and cross our fingers that it's the chloroplast...
 
