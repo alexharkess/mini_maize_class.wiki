@@ -5,8 +5,11 @@ Today in class you'll be analyzing some of the nanopore data from the mini-maize
 First, break yourselves up into 4 groups. 
 
 Group 1: Team transposon
+
 Group 2: Team mystery gene
+
 Group 3: Team organelle genome
+
 Group 4: Team LONG READ
 
 
