@@ -17,7 +17,7 @@ cd wtdbg2 && make
 
 I have uploaded our 8,000 random reads to the github link here (https://raw.githubusercontent.com/alexharkess/mini_maize_class/master/fastq_runid_15982e00f65887b19e6f3692f629d6dab2af2e09_0.fastq). Everyone individually grab a random chunk, copy and paste it into the NCBI blastx webserver (https://blast.ncbi.nlm.nih.gov/Blast.cgi?LINK_LOC=blasthome&PAGE_TYPE=BlastSearch&PROGRAM=blastx). 
 
-Do this several times, and keep track of the annotations of each fragment you find. Is it a gene, a repetitive element (you'll see words like RT, gypsy, copia, retrotransposon, repeat), or something else?
+Do this several times, and keep track of the annotations of each fragment you find. Is it a gene, a repetitive element (you'll see words like RT, reverse transcriptase, gag-pol, gypsy, copia, retrotransposon, repeat), or something else?
 
 Now let's tally up the annotations, and estimate the repeat content of maize.  
 
