@@ -7,4 +7,5 @@ Today in class you'll be analyzing some of the Oxford Nanopore data from the min
 We'll start by taking 8,000 random reads, and trying to assemble a chloroplast together with wtdbg2, an ultra-fast genome assembly algorithm. https://github.com/ruanjue/wtdbg2
 
 git clone https://github.com/ruanjue/wtdbg2
+
 cd wtdbg2 && make
