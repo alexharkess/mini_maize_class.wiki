@@ -18,6 +18,7 @@ cd wtdbg2 && make
 
 Next we'll look at the contigs, find the biggest one, which is probably the chloroplast. Let's blast it to the NCBI database. Can we build a distance-based tree of some of the alignments, and see which maize species and line our mini-maize is most closely related to?
 
+
 ### How repetitive is the corn genome?
 
 18 years ago, Blake published this paper (https://genome.cshlp.org/content/11/10/1660.full.pdf+html) that assessed the repetitive content of the corn genome by randomly sequencing small pieces of around 10,000 Bacterial Artificial Clones (BACs). Today we're going to re-do this analysis and see if Blake was right!
